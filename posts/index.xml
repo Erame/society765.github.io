@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 02 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 02</title>
+      <link>/posts/2026-12-02/</link>
+      <pubDate>Wed, 02 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-02/</guid>
+      <description>/* Seed: -1962042625 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint8_t uc_0 = 0xA2; int16_t s_1 = 0x0; int16_t s_2 = 0x2DAE; /* Function prototypes */ uint16_t func_1(); int64_t func_0(); uint16_t func_1() { int16_t *ptr_3 = &amp;amp;s_2; ptr_3 = &amp;amp;s_2; if(((((*ptr_3 || s_2) &amp;gt;= (s_2 % s_1)) ? : (*ptr_3 += (*ptr_3 ^ uc_0))) &amp;lt;= (s_2 ^= ((s_1 %= 0xC0) + (s_1 &amp;amp; s_2))))) { uint8_t *ptr_4 = &amp;amp;uc_0; } else { } *ptr_3 /= ((s_2 *= ((s_1 || *ptr_3) || (s_2 &amp;gt; s_1))) || ((s_1 *= (s_2 |= uc_0)) &amp;amp;&amp;amp; ((*ptr_3 += s_1) + (0x0 ?</description>
+    </item>
+    
     <item>
       <title>2026 11 29</title>
       <link>/posts/2026-11-29/</link>
