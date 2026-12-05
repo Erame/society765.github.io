@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 05 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 05</title>
+      <link>/posts/2026-12-05/</link>
+      <pubDate>Sat, 05 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-05/</guid>
+      <description>/* Seed: 1360052456 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint16_t us_0 = 0x0; int32_t i_1 = 0xE6C68728; uint8_t uc_2 = 0x41; int32_t i_3 = 0xBD525273; uint8_t uc_4 = 0x0; uint8_t uc_5 = 0xF4; /* Function prototypes */ uint32_t func_1(uint32_t ui_6); uint8_t func_0(); uint32_t func_1(uint32_t ui_6) { int8_t c_7 = 0x0; int8_t c_8 = 0xCE; for(i_1 = 11; i_1 &amp;lt;= 47; i_1 += 1) { uint8_t uc_9 = 0x9F; } c_8 |= (((uc_2 *= (0xEC ?</description>
+    </item>
+    
     <item>
       <title>2026 12 02</title>
       <link>/posts/2026-12-02/</link>
