@@ -6,7 +6,16 @@
     <description>Recent content on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 10</title>
+      <link>/posts/2026-12-10/</link>
+      <pubDate>Thu, 10 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-10/</guid>
+      <description>/* Seed: 264410770 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint64_t uli_0 = 0xA08C59A8BFF29A8B; int64_t li_1 = 0x469C168412C9669E; int16_t s_2 = 0x0; uint64_t uli_3 = 0x73B6540DFFF358F6; int64_t li_4 = 0xB0A790D2F016C898; int64_t li_5 = 0xCEBCDBF23F927421; uint16_t us_6 = 0x18D0; int8_t c_7 = 0x75; /* Function prototypes */ int64_t func_0(); int64_t func_0() { int64_t *ptr_8 = &amp;amp;li_4; ptr_8 = &amp;amp;uli_3; ptr_8 = &amp;amp;uli_3; ptr_8 = ptr_8; } int main(void) { func_0(); return 0; } </description>
+    </item>
+    
     <item>
       <title>2026 12 09</title>
       <link>/posts/2026-12-09/</link>
