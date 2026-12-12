@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 12</title>
+      <link>/posts/2026-12-12/</link>
+      <pubDate>Sat, 12 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-12/</guid>
+      <description>/* Seed: -1366719626 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint64_t uli_0 = 0x17DA4B12F9724506; int32_t i_1 = 0x0; uint32_t ui_2 = 0x35832AB1; int64_t li_3 = 0xA7A71E2301C840D4; uint64_t uli_4 = 0x0; /* Function prototypes */ int64_t func_0(); int64_t func_0() { uint8_t uc_5 = 0x74; } int main(void) { func_0(); return 0; } </description>
+    </item>
+    
     <item>
       <title>2026 12 10</title>
       <link>/posts/2026-12-10/</link>
