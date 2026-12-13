@@ -6,7 +6,16 @@
     <description>Recent content on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 13 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 13</title>
+      <link>/posts/2026-12-13/</link>
+      <pubDate>Sun, 13 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-13/</guid>
+      <description>/* Seed: -289861505 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ int32_t i_0 = 0x0; uint16_t us_1 = 0xC0E1; int32_t i_2 = 0x0; int64_t li_3 = 0x28F850846C7E4039; uint16_t us_4 = 0x2096; int16_t s_5 = 0x6072; int32_t i_6 = 0x1751FA17; int64_t li_7 = 0x366769119312938F; uint16_t us_8 = 0x0; uint8_t uc_9 = 0xC3; /* Function prototypes */ int64_t func_1(uint8_t uc_10); uint64_t func_0(); int64_t func_1(uint8_t uc_10) { int64_t li_11 = 0x0; uint16_t us_12 = 0x945C; lbl65DBF4AC: s_5 ^= ((((uc_9 -= i_6) ?</description>
+    </item>
+    
     <item>
       <title>2026 12 12</title>
       <link>/posts/2026-12-12/</link>
