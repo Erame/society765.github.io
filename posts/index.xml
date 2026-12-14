@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 14 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 14</title>
+      <link>/posts/2026-12-14/</link>
+      <pubDate>Mon, 14 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-14/</guid>
+      <description>/* Seed: 1637321753 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ int64_t li_0 = 0xA572479D990EAC64; uint16_t us_1 = 0x81D6; uint16_t us_2 = 0xCEBE; /* Function prototypes */ int64_t func_1(uint64_t uli_3); int8_t func_0(); int64_t func_1(uint64_t uli_3) { int32_t i_4 = 0x312EFA79; if(((((0xF7 &amp;gt;= us_1) ? (li_0 &amp;gt; uli_3) : (uli_3 &amp;gt; uli_3)) &amp;lt;= ((uli_3 ? us_1 : us_2) &amp;amp; (us_1 &amp;lt;= 0x883F))) ? : (li_0 &amp;amp;= ((li_0 | us_1) | (us_1 == 0x5396))))) { } } int8_t func_0() { int16_t s_3 = 0x1538; int8_t c_4 = 0x0; if(((func_1((s_3 = c_4)) || (c_4 |= (us_1 ^= 0x3434DE3E))) &amp;amp;&amp;amp; (((c_4 &amp;amp;&amp;amp; s_3) &amp;lt;= (c_4 || us_2)) &amp;lt; ((us_1 -= 0x971F) + (0xD6BC97FF ^ us_1))))) { if(((((s_3 || 0x0) &amp;lt; (0x2F4DA4F2 == s_3)) || ((s_3 ?</description>
+    </item>
+    
     <item>
       <title>2026 12 13</title>
       <link>/posts/2026-12-13/</link>
