@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 19</title>
+      <link>/posts/2026-12-19/</link>
+      <pubDate>Sat, 19 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-19/</guid>
+      <description>/* Seed: 860205226 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint64_t uli_0 = 0xFF62C86C93664E06; int16_t s_1 = 0x0; /* Function prototypes */ uint8_t func_1(uint16_t us_2, int16_t s_3, int16_t s_4, uint8_t uc_5); uint8_t func_0(); uint8_t func_1(uint16_t us_2, int16_t s_3, int16_t s_4, uint8_t uc_5) { int32_t i_6 = 0x14BEC875; int16_t *ptr_7 = &amp;amp;s_3; if(((((uc_5 &amp;lt; 0x0C) ? (uli_0 &amp;amp; s_1) : (*ptr_7 * uc_5)) ^ (uc_5 |= (*ptr_7 != us_2))) / ((s_4 ^= (us_2 &amp;amp; uli_0)) ?</description>
+    </item>
+    
     <item>
       <title>2026 12 15</title>
       <link>/posts/2026-12-15/</link>
