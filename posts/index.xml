@@ -6,7 +6,16 @@
     <description>Recent content in Posts on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 23</title>
+      <link>/posts/2026-12-23/</link>
+      <pubDate>Wed, 23 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-23/</guid>
+      <description>/* Seed: 1179088845 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint32_t ui_0 = 0xAA9D18D7; /* Function prototypes */ uint16_t func_1(int16_t s_1, int16_t s_2); uint8_t func_0(); uint16_t func_1(int16_t s_1, int16_t s_2) { int16_t *ptr_3 = &amp;amp;s_1; } uint8_t func_0() { int16_t s_1 = 0x5FCB; int16_t *ptr_2 = &amp;amp;s_1; func_1((ui_0 ^= (((*ptr_2 = ui_0) * (*ptr_2 &amp;amp;&amp;amp; *ptr_2)) | (ui_0 = (ui_0 %= ui_0)))), (ui_0 |= ((s_1 %= (s_1 == 0xBA)) &amp;lt;= (s_1 *= (*ptr_2 *= ui_0))))); ptr_2 = &amp;amp;s_1; } int main(void) { func_0(); return 0; } </description>
+    </item>
+    
     <item>
       <title>2026 12 19</title>
       <link>/posts/2026-12-19/</link>
