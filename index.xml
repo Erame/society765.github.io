@@ -6,7 +6,16 @@
     <description>Recent content on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 25 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026 12 25</title>
+      <link>/posts/2026-12-25/</link>
+      <pubDate>Fri, 25 Dec 2026 08:10:05 +0000</pubDate>
+      
+      <guid>/posts/2026-12-25/</guid>
+      <description>/* Seed: -2038067864 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ uint8_t uc_0 = 0x86; uint64_t uli_1 = 0x0; int16_t s_2 = 0x2EBC; int8_t c_3 = 0x8F; int16_t s_4 = 0x0; int8_t c_5 = 0x94; int16_t s_6 = 0x0; int16_t s_7 = 0x3440; int8_t c_8 = 0x59; /* Function prototypes */ int64_t func_1(int64_t li_9, uint8_t uc_10); int32_t func_0(); int64_t func_1(int64_t li_9, uint8_t uc_10) { uint16_t us_11 = 0x6FBB; if(((((s_6 &amp;gt;= c_8) * (s_4 &amp;amp; s_7)) &amp;lt;= ((s_7 ^ c_5) ?</description>
+    </item>
+    
     <item>
       <title>2026 12 23</title>
       <link>/posts/2026-12-23/</link>
