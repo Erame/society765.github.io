@@ -6,7 +6,16 @@
     <description>Recent content on The site of random C code</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:10:05 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 08:10:04 +0000</lastBuildDate><atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2027 01 01</title>
+      <link>/posts/2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 08:10:04 +0000</pubDate>
+      
+      <guid>/posts/2027-01-01/</guid>
+      <description>/* Seed: -2112962862 */ #include &amp;lt;stdint.h&amp;gt; #include &amp;lt;stdlib.h&amp;gt; /* Global variables */ int8_t c_0 = 0x62; int32_t i_1 = 0xC5BDA75C; uint8_t uc_2 = 0x0; int64_t li_3 = 0x66BFCD7998F6FF45; uint8_t uc_4 = 0x4D; uint32_t ui_5 = 0xA87F40AB; uint64_t uli_6 = 0x1AFD7661E57D4B25; int32_t i_7 = 0x217C9ECE; /* Function prototypes */ uint64_t func_1(uint32_t ui_8, uint8_t uc_9, uint64_t uli_10, uint8_t uc_11); int64_t func_0(); uint64_t func_1(uint32_t ui_8, uint8_t uc_9, uint64_t uli_10, uint8_t uc_11) { uint8_t *ptr_12 = &amp;amp;uc_2; li_3 %= ((uli_6 |= ((uc_9 -= 0x0) ^ (uli_10 -= uc_9))) ?</description>
+    </item>
+    
     <item>
       <title>2026 12 31</title>
       <link>/posts/2026-12-31/</link>
